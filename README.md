@@ -32,6 +32,12 @@ If Maven is already installed globally, this also works:
 mvn clean javafx:run
 ```
 
+If the Maven wrapper cannot run but the OpenJFX jars already exist in your local Maven cache, you can also run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\run-local.ps1
+```
+
 The app stores data locally in:
 
 ```text
@@ -55,13 +61,13 @@ src/main/java/com/mycards/flashcards
     DataStore.java
     PasswordService.java
 docs
-  detailed-Report.pdf
-  2page-summary.pdf
-  screenshots
+  Project_Report.md
+  Two_Page_Summary.md
 pom.xml
 mvnw
 mvnw.cmd
 .mvn/wrapper
   maven-wrapper.jar
   maven-wrapper.properties
+run-local.ps1
 ```
