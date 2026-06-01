@@ -1,6 +1,7 @@
 target/
 .idea/
 .vscode/
+.run/
 *.iml
 *.class
 *.log
